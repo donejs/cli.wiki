@@ -2,4 +2,4 @@ DoneJS generators run when the user types `donejs add foo`. These are special ge
 
 # Create donejs-foo project
 
-When the user types `donejs add foo` DoneJS will npm install the `donejs-foo` package. Any time you want to create a donejs generator simply give it a package name of *donejs-NAME* and registry it on NPM.
+When the user types `donejs add foo` DoneJS will npm install the `donejs-foo` package. Any time you want to create a donejs generator simply give it a package name of **donejs-NAME** and registry it on NPM.
