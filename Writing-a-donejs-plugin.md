@@ -6,7 +6,7 @@ donejs add foo bar
 
 # Create donejs-foo project
 
-When the user types `donejs add foo` DoneJS will npm install the `donejs-foo` package. Any time you want to create a donejs generator simply give it a package name of **donejs-NAME** and registry it on NPM.
+When the user types `donejs add foo` DoneJS will npm install the `donejs-foo` package. Any time you want to create a donejs generator simply give it a package name of **donejs-NAME** and publish it to NPM.
 
 Create a new project folder and run `npm init` and answer the questions; the name of the project will be donejs-foo, the rest is up to you.
 
