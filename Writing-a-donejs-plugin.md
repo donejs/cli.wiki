@@ -42,9 +42,21 @@ var generator = require("yeoman-generator");
 var fs = require("fs");
 
 module.exports = generator.Base.extend({
+  constructor: function(){
+    generators.Base.apply(this, arguments);
+
+    this.argument("name", {
+      type: String,
+      required: true
+    });
+  },
+
   writing: function() {
     var done = this.async();
     var outputPath = this.destinationPath("foo");
+
+    // This should be "foo"
+    var name = this.name;
 
     fs.writeFile(outputPath, "bar", function(err){
       done();
