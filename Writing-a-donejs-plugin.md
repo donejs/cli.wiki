@@ -14,7 +14,7 @@ Create a new project folder and run `npm init` and answer the questions; the nam
 
 There are 2 ways to structure donejs-foo; with a single generator or with multiple generators.
 
-## Multiple Generators 
+### Multiple Generators 
 
 A plugin can have multiple generators associated with it. Open up the file you specified as the `main` in your package.json and write this:
 
@@ -25,7 +25,7 @@ exports.bar = require("../bar/index");
 
 Let me explain what this says. This tells DoneJS that there are 2 generators for this plugin; the *default* and *bar* generators. In the case of our example when the user types `donejs add foo bar` the bar generator is the one that will be run. If the user hadn't specified an argument then the default generator would be the one that is ran.
 
-## Single Generator
+### Single Generator
 
 The other option is to specify a single export for your module which will act as the plugin's only generator. Reopen your `main` and write this:
 
@@ -52,3 +52,23 @@ module.exports = generator.Base.extend({
   }
 });
 ```
+
+Generators can do many things such as prompt users for questions that help with configuring the generator; in our example we are simplying writing out to a file **foo** in the user's project folder.
+
+## Registering
+
+Now that you've created your first DoneJS plugin you need to register it on NPM in order to be able to use it. If you haven't already, set up a project on GitHub and push your changes there. The next step would be to publish to NPM, but since this is just a test project there's no need to publish it. Instead you can test your plugin by typing:
+
+```shell
+npm link
+```
+
+This will make it available on your computer for testing. Create a new DoneJS project (or use an existing project you have) and run:
+
+```shell
+donejs add foo bar
+```
+
+The generator should be installed and ran and the result should be a **foo** file in your project's folder.
+
+That's it! If this were a real plugin you'd next run `npm publish` to publish the project to NPM for others to use. For a more complete example check out [donejs-cordova](https://github.com/donejs/donejs-cordova).
