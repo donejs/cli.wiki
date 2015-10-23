@@ -65,7 +65,7 @@ module.exports = generator.Base.extend({
 });
 ```
 
-Generators can do many things such as prompt users for questions that help with configuring the generator; in our example we are simplying writing out to a file **foo** in the user's project folder.
+Generators can do many things such as prompt users for questions that help with configuring the generator; in our example we are simply writing out to a file **foo** in the user's project folder.
 
 ## Registering
 
