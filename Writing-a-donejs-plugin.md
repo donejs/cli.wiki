@@ -8,7 +8,7 @@ donejs add foo bar
 
 When the user types `donejs add foo` DoneJS will npm install the `donejs-foo` package. Any time you want to create a donejs generator simply give it a package name of **donejs-NAME** and registry it on NPM.
 
-Create a new project folder and run `npm init` and answer the questions; the name of hte project will be donejs-foo, the rest is up to you.
+Create a new project folder and run `npm init` and answer the questions; the name of the project will be donejs-foo, the rest is up to you.
 
 ## Write generator
 
@@ -57,7 +57,7 @@ Generators can do many things such as prompt users for questions that help with 
 
 ## Registering
 
-Now that you've created your first DoneJS plugin you need to register it on NPM in order to be able to use it. If you haven't already, set up a project on GitHub and push your changes there. The next step would be to publish to NPM, but since this is just a test project there's no need to publish it. Instead you can test your plugin by typing:
+The next step would be to publish to NPM, but since this is just a test project there's no need to publish it. Instead you can test your plugin by typing:
 
 ```shell
 npm link
